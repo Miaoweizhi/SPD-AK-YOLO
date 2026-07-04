@@ -1,0 +1,13 @@
+train: E:\czc\YOLOv10\ultralytics-main\KITTI\train\images
+val: E:\czc\YOLOv10\ultralytics-main\KITTI\valid\images
+test: E:\czc\YOLOv10\ultralytics-main\KITTI\test\images
+
+nc: 3
+names: ['Car', 'Cyclist', 'Pedestrian']
+
+roboflow:
+  workspace: ahmed-stohy
+  project: kitti-eux6l
+  version: 2
+  license: MIT
+  url: https://universe.roboflow.com/ahmed-stohy/kitti-eux6l/dataset/2
